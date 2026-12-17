@@ -1,5 +1,4 @@
-[variant-2-red-apple-custom.md](https://github.com/user-attachments/files/36515089/variant-2-red-apple-custom.md)
-<div align="center">
+
 
 <!-- Красная волна-шапка -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16161a,50:6b1020,100:e63946&height=170&section=header&text=RedApple&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Developer%20%E2%80%A2%20Builder&descAlignY=62&descSize=16&animation=fadeIn" width="100%" />
